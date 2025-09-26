@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorSnackBarSuccess">#8BC34A</color>
+    <color name="colorSnackBarError">#F72400</color>
+
+
+    <color name="main_color">#154D8E</color>
+    <color name="secondary_color">#122D4E</color>
+    <color name="brown">#717171</color>
+    <color name="subtile">#E6ECF4</color>
+
+    <color name="lightwhite">#D8EAFF</color>
+    <color name="dark_brown">#7D7F88</color>
+    <color name="normal_black">#1A1D26</color>
+
+    <color name="customRed">#FF0000</color>
+    <color name="customGray">#808080</color>
+</resources>

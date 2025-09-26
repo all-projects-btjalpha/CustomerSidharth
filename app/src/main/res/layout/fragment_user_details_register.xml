@@ -1,0 +1,687 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    tools:context=".Fragment.OnBoarding.UserDetailsRegisterFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/_20sdp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Retailer Details"
+            android:textSize="@dimen/_18sdp"
+            android:textColor="#00182E"
+            android:layout_marginTop="@dimen/_30sdp"/>
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/ci_owner_image"
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="@dimen/_150sdp"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:src="@drawable/userr" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Owner Image"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="First Name"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:hintEnabled="false"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_8sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_first_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Your First Name"
+                android:inputType="textCapSentences"
+                android:padding="@dimen/_10sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"
+                android:textSize="@dimen/_14sdp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Middle Name"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:hintEnabled="false"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_8sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_middle_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Your Middle Name"
+                android:inputType="textCapSentences"
+                android:padding="@dimen/_10sdp"
+                android:textSize="@dimen/_14sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Last Name"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:hintEnabled="false"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_8sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_last_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Your Last Name"
+                android:inputType="textCapSentences"
+                android:padding="@dimen/_10sdp"
+                android:textSize="@dimen/_14sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Email"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="@dimen/_200sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:hintEnabled="false"
+                app:boxStrokeColor="#C5C6C8"
+                app:hintTextColor="#9A9FAE"
+                app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+                app:boxCornerRadiusTopStart="@dimen/_8sdp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_email"
+                    android:layout_width="@dimen/_200sdp"
+                    android:layout_height="wrap_content"
+                    android:hint="Eg: example@domain.com"
+                    android:inputType="textEmailAddress"
+                    android:padding="@dimen/_10sdp"
+                    android:textSize="@dimen/_14sdp"
+                    android:textColor="#00182E"
+                    android:textColorHint="#9A9FAE"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/tv_verify_email"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:gravity="center"
+                android:text="Verify"
+                android:textColor="@color/main_color"
+                android:textSize="@dimen/_15sdp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Primary Number"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:textColor="#15171E"
+                android:textSize="@dimen/_11sdp"
+                />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"/>
+            <TextView
+                android:id="@+id/tv_verifynkjkjjkumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Verify number"
+                android:visibility="invisible"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:textColor="#15171E"
+                android:textSize="@dimen/_11sdp"
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="@dimen/_200sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:hintEnabled="false"
+                app:boxStrokeColor="#C5C6C8"
+                app:hintTextColor="#9A9FAE"
+                app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+                app:boxCornerRadiusTopStart="@dimen/_8sdp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_primary_number"
+                    android:layout_width="@dimen/_200sdp"
+                    android:layout_height="wrap_content"
+                    android:hint="Eg: 12345 67890"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="#00182E"
+                    android:textColorHint="#9A9FAE"
+                    android:textSize="@dimen/_14sdp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/tv_verifynumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:gravity="center"
+                android:text="Verify"
+                android:textColor="@color/main_color"
+                android:textSize="@dimen/_15sdp" />
+        </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Secondary Number"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:hintEnabled="false"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_secondary_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Eg: 12345 67890"
+                android:inputType="number"
+                android:maxLength="10"
+                android:padding="@dimen/_10sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"
+                android:textSize="@dimen/_14sdp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gender"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:boxStrokeColor="@color/main_color"
+                app:cursorColor="@color/main_color"
+                android:background="@drawable/propeerty_details_et_back"
+                android:padding="@dimen/_15sdp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <Spinner
+                    android:id="@+id/et_gender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="2"
+                    android:hint="@null"
+                    android:textColor="#00182E"
+                    android:textColorHint="#1A1E25"
+                    android:textSize="@dimen/_14sdp"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tender "
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:boxStrokeColor="@color/main_color"
+                app:cursorColor="@color/main_color"
+                android:background="@drawable/propeerty_details_et_back"
+                android:padding="@dimen/_15sdp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <Spinner
+                    android:id="@+id/et_tender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:maxLength="2"
+                    android:hint="@null"
+                    android:textColor="#00182E"
+                    android:textColorHint="#1A1E25"
+                    android:textSize="@dimen/_14sdp"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="D.O.B"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintEnabled="false"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_dob"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Eg: DD/MM/YYYY"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:inputType="none"
+                android:padding="@dimen/_10sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"
+                android:textSize="@dimen/_14sdp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Occupation"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_occupation"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences"
+                android:padding="@dimen/_10sdp"
+                android:textSize="@dimen/_14sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monthly Salary"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_monthly_salary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="7"
+                android:padding="@dimen/_10sdp"
+                android:textSize="@dimen/_14sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <!-- Aadhaar Number Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aadhaar Card"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="#15171E"
+            android:layout_marginTop="@dimen/_20sdp"/>
+
+        <ImageView
+            android:id="@+id/iv_aadhaar_front"
+            android:src="@drawable/image_piker_icon"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:contentDescription="Pick Aadhaar Front Image"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:scaleType="fitCenter"/>
+
+        <ImageView
+            android:id="@+id/iv_aadhaar_back"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:layout_marginBottom="@dimen/_16sdp"
+            android:contentDescription="Pick Aadhaar Back Image"
+            android:scaleType="fitCenter"
+            android:src="@drawable/image_piker_icon" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aadhaar Number"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintEnabled="false"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_aadhaar_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Eg: XXXX-XXXX-XXXX"
+                android:inputType="number"
+                android:maxLength="12"
+                android:padding="@dimen/_10sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PAN Card"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="#15171E"
+            android:layout_marginTop="@dimen/_20sdp"/>
+
+
+
+        <ImageView
+            android:id="@+id/iv_pan_front"
+            android:src="@drawable/image_piker_icon"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:contentDescription="Pick PAN Front Image"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:scaleType="fitCenter"/>
+
+        <ImageView
+            android:id="@+id/iv_pan_back"
+            android:src="@drawable/image_piker_icon"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:contentDescription="Pick PAN Back Image"
+            android:layout_marginBottom="@dimen/_16sdp"
+            android:scaleType="fitCenter"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pan Number"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:hintEnabled="false"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_pan_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Eg: ABCDE1234F"
+                android:maxLength="10"
+                android:inputType="textCapCharacters"
+                android:padding="@dimen/_10sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GST Image"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="#15171E"
+            android:layout_marginTop="@dimen/_20sdp"/>
+
+
+
+        <ImageView
+            android:id="@+id/iv_gst_front"
+            android:src="@drawable/image_piker_icon"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:contentDescription="Pick PAN Front Image"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:scaleType="fitCenter"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GST Number"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            app:hintEnabled="false"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_gst_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Eg: 22AAAAA0000A1Z5"
+                android:inputType="textCapCharacters"
+                android:maxLength="15"
+                android:padding="@dimen/_10sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shop Image"
+            android:textSize="@dimen/_14sdp"
+            android:textColor="#15171E"
+            android:layout_marginTop="@dimen/_20sdp"/>
+
+        <ImageView
+            android:id="@+id/iv_shop_photo"
+            android:src="@drawable/image_piker_icon"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_70sdp"
+            android:contentDescription="Pick PAN Front Image"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:scaleType="fitCenter"/>
+
+        <TextView
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loan Amount"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textColor="#15171E"
+            android:textSize="@dimen/_11sdp"
+            />
+        <com.google.android.material.textfield.TextInputLayout
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxStrokeColor="#C5C6C8"
+            app:hintTextColor="#9A9FAE"
+            app:boxCornerRadiusBottomEnd="@dimen/_8sdp"
+            app:boxCornerRadiusTopStart="@dimen/_8sdp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_loanamount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="7"
+                android:padding="@dimen/_10sdp"
+                android:textSize="@dimen/_14sdp"
+                android:textColor="#00182E"
+                android:textColorHint="#9A9FAE"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_nxt_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:background="@drawable/bt_next_back"
+            android:text="Next"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_14sdp" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_280sdp"/>
+    </LinearLayout>
+
+
+
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "417336018263",
+    "project_id": "non-brokerage",
+    "storage_bucket": "non-brokerage.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417336018263:android:510933eb08a3a877986a12",
+        "android_client_info": {
+          "package_name": "com.nonbrokerage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2_C00mOM1ggaWd0J-aQaT1CtRuyLx7aY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

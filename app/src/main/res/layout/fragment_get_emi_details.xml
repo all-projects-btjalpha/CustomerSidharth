@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".Fragment.GetEmiDetailsFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/_50sdp"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/common_tool_bar"/>
+
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Customer Id:"/>
+
+            <TextView
+                android:id="@+id/tv_customer_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Emi Id:"/>
+
+            <TextView
+                android:id="@+id/tv_emi_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold"
+            android:text="Product Id:"/>
+
+        <TextView
+            android:id="@+id/tv_product_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:textSize="@dimen/_14sdp"
+            android:text="55566585225855"/>
+
+    </RelativeLayout>
+        <RelativeLayout
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold"
+            android:text="IMEI First:"/>
+
+        <TextView
+            android:id="@+id/tv_imei"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:textSize="@dimen/_14sdp"
+            android:text="55566585225855"/>
+
+    </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="IMEI Second:"/>
+
+            <TextView
+                android:id="@+id/tv_imei_second"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Loan Amount:"/>
+
+            <TextView
+                android:id="@+id/tv_loan_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Down Payment:"/>
+
+            <TextView
+                android:id="@+id/tv_down_payment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Additional Pay:"/>
+
+            <TextView
+                android:id="@+id/tv_addititional_pay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Sub Total Loan:"/>
+
+            <TextView
+                android:id="@+id/tv_sub_total_loan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="State Tax:"/>
+
+            <TextView
+                android:id="@+id/tv_state_tex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Total Loan:"/>
+
+            <TextView
+                android:id="@+id/total_loan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="State:"/>
+
+            <TextView
+                android:id="@+id/tv_state"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="City:"/>
+
+            <TextView
+                android:id="@+id/tv_city"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Tenure Month:"/>
+
+            <TextView
+                android:id="@+id/tenure_month"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Loan Monthly:"/>
+
+            <TextView
+                android:id="@+id/loan_monthly"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/rl_emi_date"
+            android:visibility="gone"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Emi Date:"/>
+
+            <TextView
+                android:id="@+id/tv_emi_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Date:"/>
+
+            <TextView
+                android:id="@+id/tv_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Bounce Price:"/>
+
+            <TextView
+                android:id="@+id/tv_panelty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                android:text="Status:"/>
+
+            <TextView
+                android:id="@+id/tv_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:textSize="@dimen/_14sdp"
+                android:text="55566585225855"/>
+
+        </RelativeLayout>
+        <TextView
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold"
+            android:text="EMI Shedule"/>
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_emi_shedule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

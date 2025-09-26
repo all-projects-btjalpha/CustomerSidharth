@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_nav_graph.xml"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.reatailers.Fragments.Other.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" >
+        <action
+            android:id="@+id/action_splashFragment_to_logInFragment"
+            app:destination="@id/logInFragment" />
+        <action
+            android:id="@+id/action_splashFragment_to_userDetailsRegisterFragment"
+            app:destination="@id/userDetailsRegisterFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/logInFragment"
+        android:name="com.reatailers.Fragments.Auth.Login.LogInFragment"
+        android:label="fragment_log_in"
+        tools:layout="@layout/fragment_log_in" />
+    <fragment
+        android:id="@+id/userDetailsRegisterFragment"
+        android:name="com.reatailers.Fragments.Auth.register.UserDetailsRegisterFragment"
+        android:label="fragment_user_details_register"
+        tools:layout="@layout/fragment_user_details_register" >
+        <action
+            android:id="@+id/action_userDetailsRegisterFragment_to_userLocationsRegisterFragment"
+            app:destination="@id/userLocationsRegisterFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/userLocationsRegisterFragment"
+        android:name="com.reatailers.Fragments.Auth.register.UserLocationsRegisterFragment"
+        android:label="fragment_user_locations_register"
+        tools:layout="@layout/fragment_user_locations_register" >
+        <action
+            android:id="@+id/action_userLocationsRegisterFragment_to_userDocumentRegisterFragment"
+            app:destination="@id/userDocumentRegisterFragment" />
+        <argument
+            android:name="UserDetails"
+            app:argType="com.reatailers.Model.UserDetailModel" />
+    </fragment>
+    <fragment
+        android:id="@+id/userDocumentRegisterFragment"
+        android:name="com.reatailers.Fragments.Auth.register.UserDocumentRegisterFragment"
+        android:label="fragment_user_document_register"
+        tools:layout="@layout/fragment_user_document_register" >
+        <action
+            android:id="@+id/action_userDocumentRegisterFragment_to_userBankDetailsFragment"
+            app:destination="@id/userBankDetailsFragment" />
+        <argument
+            android:name="userLocations"
+            app:argType="com.reatailers.Model.UserLocationModel" />
+    </fragment>
+    <fragment
+        android:id="@+id/userBankDetailsFragment"
+        android:name="com.reatailers.Fragments.Auth.register.UserBankDetailsFragment"
+        android:label="fragment_user_bank_details"
+        tools:layout="@layout/fragment_user_bank_details" >
+        <argument
+            android:name="userDoc"
+            app:argType="com.reatailers.Model.UserDoc" />
+    </fragment>
+</navigation>

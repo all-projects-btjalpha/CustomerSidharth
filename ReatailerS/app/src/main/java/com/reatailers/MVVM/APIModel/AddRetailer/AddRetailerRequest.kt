@@ -1,0 +1,30 @@
+package com.reatailers.MVVM.APIModel.AddRetailer
+
+data class AddRetailerRequest(
+    val aadhaar_back: String,
+    val aadhaar_front: String,
+    val aadhaar_number: String,
+    val account_number: String,
+    val bank_name: String,
+    val branch_name: String,
+    val cancel_check: String,
+    val city: String,
+    val email_id: String,
+    val first_name: String,
+    val gender: String,
+    val gst_number: String,
+    val gst_photo: String,
+    val ifsc_code: String,
+    val last_name: String,
+    val lats: String,
+    val longs: String,
+    val mid_name: String,
+    val owner_photo: String,
+    val pan_number: String,
+    val pan_photo: String,
+    val pincode: String,
+    val primary_number: String,
+    val second_number: String,
+    val shop_photo: String,
+    val state: String
+)

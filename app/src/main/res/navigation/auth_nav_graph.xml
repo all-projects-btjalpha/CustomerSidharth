@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_nav_graph.xml"
+    app:startDestination="@id/splashFragment">
+
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.customersiddharth.Fragment.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" >
+        <action
+            android:id="@+id/action_splashFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/auth_nav_graph.xml"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_userDetailsRegisterFragment"
+            app:destination="@id/userDetailsRegisterFragment" />
+        <action
+            android:id="@+id/action_splashFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/auth_nav_graph.xml"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.customersiddharth.Fragment.LoginFragment"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_userDetailsRegisterFragment"
+            app:destination="@id/userDetailsRegisterFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.customersiddharth.Fragment.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_financeFragment"
+            app:destination="@id/financeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_userDetailsFragment"
+            app:destination="@id/userDetailsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_userDetailsRegisterFragment"
+            app:destination="@id/userDetailsRegisterFragment"
+            app:popUpTo="@id/auth_nav_graph.xml"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_homeFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/auth_nav_graph.xml"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_homeFragment_to_financeAdharVerifyFragment"
+            app:destination="@id/financeAdharVerifyFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_customerListFragment"
+            app:destination="@id/customerListFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_dashBoardFragment"
+            app:destination="@id/dashBoardFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_allEmiListFragment"
+            app:destination="@id/allEmiListFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/productDetailsFragment"
+        android:name="com.customersiddharth.Fragment.ProductDetailsFragment"
+        android:label="fragment_product_details"
+        tools:layout="@layout/fragment_product_details" >
+        <argument
+            android:name="productId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_userDetailsFragment"
+            app:destination="@id/userDetailsFragment" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_adharVerifyFragment"
+            app:destination="@id/adharVerifyFragment" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_allEmiListFragment"
+            app:destination="@id/allEmiListFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/webViewFragment"
+        android:name="com.customersiddharth.Fragment.WebViewFragment"
+        android:label="fragment_web_view"
+        tools:layout="@layout/fragment_web_view" >
+        <argument
+            android:name="webLink"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/userDetailsFragment"
+        android:name="com.customersiddharth.Fragment.UserDetailsFragment"
+        android:label="fragment_user_details"
+        tools:layout="@layout/fragment_user_details" >
+        <argument
+            android:name="productId"
+            app:argType="string" />
+        <argument
+            android:name="customerId"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_userDetailsFragment_to_bankDetailsFragment"
+            app:destination="@id/bankDetailsFragment" />
+        <action
+            android:id="@+id/action_userDetailsFragment_to_emiDetailsFragment"
+            app:destination="@id/emiDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/digitalSignatureFragment"
+        android:name="com.customersiddharth.Fragment.DigitalSignatureFragment"
+        android:label="fragment_digital_signature"
+        tools:layout="@layout/fragment_digital_signature" >
+
+        <argument
+            android:name="EmiDetails"
+            app:argType="com.customersiddharth.Model.EmiDetails" />
+        <action
+            android:id="@+id/action_digitalSignatureFragment_to_customerListFragment"
+            app:destination="@id/customerListFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/financeFragment"
+        android:name="com.customersiddharth.Fragment.FinanceFragment"
+        android:label="fragment_finance"
+        tools:layout="@layout/fragment_finance" >
+        <argument
+            android:name="customerId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_financeFragment_to_financeBankDetailFragment"
+            app:destination="@id/financeBankDetailFragment" />
+        <action
+            android:id="@+id/action_financeFragment_to_financeDetailsFragment"
+            app:destination="@id/financeDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/userDetailsRegisterFragment"
+        android:name="com.customersiddharth.Fragment.OnBoarding.UserDetailsRegisterFragment"
+        android:label="fragment_user_details_register"
+        tools:layout="@layout/fragment_user_details_register" >
+        <action
+            android:id="@+id/action_userDetailsRegisterFragment_to_userLocationRegisterFragment"
+            app:destination="@id/userLocationRegisterFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/userLocationRegisterFragment"
+        android:name="com.customersiddharth.Fragment.OnBoarding.UserLocationRegisterFragment"
+        android:label="fragment_user_location_register"
+        tools:layout="@layout/fragment_user_location_register" >
+        <action
+            android:id="@+id/action_userLocationRegisterFragment_to_userDocumentRegisterFragment"
+            app:destination="@id/userDocumentRegisterFragment" />
+        <argument
+            android:name="UserDetails"
+            app:argType="com.customersiddharth.Model.UserDetailModel" />
+        <action
+            android:id="@+id/action_userLocationRegisterFragment_to_userBankDetailsFragment"
+            app:destination="@id/userBankDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/userBankDetailsFragment"
+        android:name="com.customersiddharth.Fragment.OnBoarding.UserBankDetailsFragment"
+        android:label="fragment_user_bank_details"
+        tools:layout="@layout/fragment_user_bank_details" >
+        <argument
+            android:name="userLocations"
+            app:argType="com.customersiddharth.Model.UserLocationModel" />
+        <action
+            android:id="@+id/action_userBankDetailsFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/auth_nav_graph.xml"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/userDocumentRegisterFragment"
+        android:name="com.customersiddharth.Fragment.OnBoarding.UserDocumentRegisterFragment"
+        android:label="fragment_user_document_register"
+        tools:layout="@layout/fragment_user_document_register" >
+        <argument
+            android:name="userLocations"
+            app:argType="com.customersiddharth.Model.UserLocationModel" />
+        <action
+            android:id="@+id/action_userDocumentRegisterFragment_to_userBankDetailsFragment"
+            app:destination="@id/userBankDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/bankDetailsFragment"
+        android:name="com.customersiddharth.Fragment.BankDetailsFragment"
+        android:label="fragment_bank_details"
+        tools:layout="@layout/fragment_bank_details" >
+        <action
+            android:id="@+id/action_bankDetailsFragment_to_digitalSignatureFragment"
+            app:destination="@id/digitalSignatureFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/financeBankDetailFragment"
+        android:name="com.customersiddharth.Fragment.FinanceBankDetailFragment"
+        android:label="fragment_finance_bank_detail"
+        tools:layout="@layout/fragment_finance_bank_detail" >
+        <argument
+            android:name="userAllDetail"
+            app:argType="com.customersiddharth.Model.UserAllDetails" />
+        <action
+            android:id="@+id/action_financeBankDetailFragment_to_financeDigitalSignatureFragment"
+            app:destination="@id/financeDigitalSignatureFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/financeDigitalSignatureFragment"
+        android:name="com.customersiddharth.Fragment.FinanceDigitalSignatureFragment"
+        android:label="fragment_finance_digital_signature"
+        tools:layout="@layout/fragment_finance_digital_signature" >
+        <argument
+            android:name="FinanceDetails"
+            app:argType="com.customersiddharth.Model.FinanceDetails" />
+        <action
+            android:id="@+id/action_financeDigitalSignatureFragment_to_customerListFragment"
+            app:destination="@id/customerListFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/adharVerifyFragment"
+        android:name="com.customersiddharth.Fragment.AdharVerifyFragment"
+        android:label="fragment_adhar_verify"
+        tools:layout="@layout/fragment_adhar_verify" >
+        <argument
+            android:name="productId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_adharVerifyFragment_to_userDetailsFragment"
+            app:destination="@id/userDetailsFragment" />
+        <action
+            android:id="@+id/action_adharVerifyFragment_to_emiDetailsFragment"
+            app:destination="@id/emiDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/emiDetailsFragment"
+        android:name="com.customersiddharth.Fragment.EmiDetailsFragment"
+        android:label="fragment_emi_details"
+        tools:layout="@layout/fragment_emi_details" >
+        <argument
+            android:name="productId"
+            app:argType="string" />
+        <argument
+            android:name="customerId"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_emiDetailsFragment_to_digitalSignatureFragment"
+            app:destination="@id/digitalSignatureFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/financeAdharVerifyFragment"
+        android:name="com.customersiddharth.Fragment.FinanceAdharVerifyFragment"
+        android:label="fragment_finance_adhar_verify"
+        tools:layout="@layout/fragment_finance_adhar_verify" >
+        <action
+            android:id="@+id/action_financeAdharVerifyFragment_to_financeFragment"
+            app:destination="@id/financeFragment" />
+        <action
+            android:id="@+id/action_financeAdharVerifyFragment_to_financeDetailsFragment"
+            app:destination="@id/financeDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/financeDetailsFragment"
+        android:name="com.customersiddharth.Fragment.FinanceDetailsFragment"
+        android:label="fragment_finance_details"
+        tools:layout="@layout/fragment_finance_details" >
+        <argument
+            android:name="customerId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_financeDetailsFragment_to_financeDigitalSignatureFragment"
+            app:destination="@id/financeDigitalSignatureFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/customerListFragment"
+        android:name="com.customersiddharth.Fragment.CustomerListFragment"
+        android:label="fragment_customer_list"
+        tools:layout="@layout/fragment_customer_list" >
+        <action
+            android:id="@+id/action_customerListFragment_to_getCustomerFragment"
+            app:destination="@id/getCustomerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/getCustomerFragment"
+        android:name="com.customersiddharth.Fragment.GetCustomerFragment"
+        android:label="fragment_get_customer"
+        tools:layout="@layout/fragment_get_customer" >
+
+        <argument
+            android:name="customerId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_getCustomerFragment_to_getEmiDetailsFragment"
+            app:destination="@id/getEmiDetailsFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/getEmiDetailsFragment"
+        android:name="com.customersiddharth.Fragment.GetEmiDetailsFragment"
+        android:label="fragment_get_emi_details"
+        tools:layout="@layout/fragment_get_emi_details" >
+        <argument
+            android:name="EmiId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_getEmiDetailsFragment_to_payEmiCashFragment"
+            app:destination="@id/payEmiCashFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/payEmiCashFragment"
+        android:name="com.customersiddharth.Fragment.PayEmiCashFragment"
+        android:label="fragment_pay_emi_cash"
+        tools:layout="@layout/fragment_pay_emi_cash" >
+        <argument
+            android:name="EmiId"
+            app:argType="string" />
+        <argument
+            android:name="TotalLoanPrice"
+            app:argType="string" />
+        <argument
+            android:name="payDate"
+            app:argType="string" />
+        <argument
+            android:name="payPrice"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_payEmiCashFragment_to_getEmiDetailsFragment"
+            app:destination="@id/getEmiDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/dashBoardFragment"
+        android:name="com.customersiddharth.Fragment.DashBoardFragment"
+        android:label="fragment_dash_board"
+        tools:layout="@layout/fragment_dash_board" >
+        <action
+            android:id="@+id/action_dashBoardFragment_to_allEmiListFragment"
+            app:destination="@id/allEmiListFragment" />
+        <action
+            android:id="@+id/action_dashBoardFragment_to_totalPendingEmiFragment"
+            app:destination="@id/totalPendingEmiFragment" />
+        <action
+            android:id="@+id/action_dashBoardFragment_to_totalActiveEmiFragment"
+            app:destination="@id/totalActiveEmiFragment" />
+        <action
+            android:id="@+id/action_dashBoardFragment_to_totalCancelEmiFragment"
+            app:destination="@id/totalCancelEmiFragment" />
+        <action
+            android:id="@+id/action_dashBoardFragment_to_totalCompleteEmiFragment"
+            app:destination="@id/totalCompleteEmiFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/allEmiListFragment"
+        android:name="com.customersiddharth.Fragment.AllEmiListFragment"
+        android:label="fragment_all_emi_list"
+        tools:layout="@layout/fragment_all_emi_list" >
+
+        <action
+            android:id="@+id/action_allEmiListFragment_to_getEmiDetailsFragment"
+            app:destination="@id/getEmiDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/totalPendingEmiFragment"
+        android:name="com.customersiddharth.Fragment.DashBoardAllView.TotalPendingEmiFragment"
+        android:label="fragment_total_pending_emi"
+        tools:layout="@layout/fragment_total_pending_emi" >
+        <action
+            android:id="@+id/action_totalPendingEmiFragment_to_getEmiDetailsFragment"
+            app:destination="@id/getEmiDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/totalActiveEmiFragment"
+        android:name="com.customersiddharth.Fragment.DashBoardAllView.TotalActiveEmiFragment"
+        android:label="fragment_total_active_emi"
+        tools:layout="@layout/fragment_total_active_emi" >
+        <action
+            android:id="@+id/action_totalActiveEmiFragment_to_getEmiDetailsFragment"
+            app:destination="@id/getEmiDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/totalCancelEmiFragment"
+        android:name="com.customersiddharth.Fragment.DashBoardAllView.TotalCancelEmiFragment"
+        android:label="fragment_total_cancel_emi"
+        tools:layout="@layout/fragment_total_cancel_emi" >
+        <action
+            android:id="@+id/action_totalCancelEmiFragment_to_getEmiDetailsFragment"
+            app:destination="@id/getEmiDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/totalCompleteEmiFragment"
+        android:name="com.customersiddharth.Fragment.DashBoardAllView.TotalCompleteEmiFragment"
+        android:label="fragment_total_complete_emi"
+        tools:layout="@layout/fragment_total_complete_emi" >
+        <action
+            android:id="@+id/action_totalCompleteEmiFragment_to_getEmiDetailsFragment"
+            app:destination="@id/getEmiDetailsFragment" />
+    </fragment>
+</navigation>
